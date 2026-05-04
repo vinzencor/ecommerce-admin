@@ -27,7 +27,6 @@ export default function OrderTimeline({ status, createdAt }: OrderTimelineProps)
   const getStepStatus = (step: string): 'completed' | 'current' | 'upcoming' => {
     const statusOrder = ['PENDING', 'CONFIRMED', 'PROCESSING', 'SHIPPED', 'DELIVERED']
     const currentIdx = statusOrder.indexOf(status)
-    const stepIdx = statusOrder.indexOf(step)
 
     // Normalize stepIdx if step is CONFIRMED or PROCESSING to be comparable
     // But wait, the steps in UI are PENDING, PROCESSING, SHIPPED, DELIVERED.
